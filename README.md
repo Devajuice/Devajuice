@@ -29,6 +29,8 @@
 
 ---
 
+![Now playing on ListenBrainz](https://devajuice.com/api/music-status)
+
 ## 🚀 About Me
 
 - 💻 Student and full-stack developer focused on building useful, real-world web applications.
